@@ -1,0 +1,4 @@
+LISTE DE COURSES (PWA) - version 6
+Dépose tous les fichiers à la racine de ton dépôt GitHub (remplace les anciens).
+Rouvre ensuite l'appli avec une connexion : elle se met à jour toute seule.
+Fais cette mise à jour AVANT de repasser le dépôt en privé.
